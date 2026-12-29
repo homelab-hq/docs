@@ -17,7 +17,7 @@ Our infrastructure is built on four core pillars:
 
 1.  **Zero-Trust Networking**: Powered by [Tailscale](https://tailscale.com), providing a private, encrypted mesh network.
 2.  **Internal Reverse Proxy**: [Nginx Proxy Manager](https://nginxproxymanager.com) handles SSL/TLS and domain routing *within* the private network.
-3.  **Infrastructure as Code**: Everything is containerized and managed via `docker compose` with a unified `Makefile` API.
+3.  **Infrastructure as Code**: Everything is containerized and managed via `docker compose` with a unified CLI, [`lab`](operations/management.md).
 4.  **Observability**: A full Prometheus/Grafana stack for real-time monitoring and alerting.
 
 ## 💻 Hardware & Host Environment
@@ -51,9 +51,13 @@ If you are setting up this lab for the first time:
     # Edit .envrc with your secrets
     direnv allow
     ```
-3.  **Deploy Stack**:
+3.  **Install the CLI** (needs [uv](https://docs.astral.sh/uv/)):
     ```bash
-    make up
+    uv tool install --managed-python --python 3.14 --editable ./cli
+    ```
+4.  **Deploy Stack**:
+    ```bash
+    lab up
     ```
 
 [Read the full Security Model :octicons-arrow-right-24:](security.md)

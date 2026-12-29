@@ -14,7 +14,7 @@ This wiki provides a comprehensive overview of a private, zero-trust homelab inf
 -   **Architecture**: High-level and detailed component diagrams.
 -   **Security Model**: Deep-dive into Tailscale, zero-trust principles, and secrets management.
 -   **Service Catalog**: Documentation for monitoring, media automation, and custom bridging services.
--   **Operations**: Guides for stack management using a unified CLI (Makefile).
+-   **Operations**: Guides for stack management using a unified CLI (`lab`).
 
 ## 🚀 Vision
 

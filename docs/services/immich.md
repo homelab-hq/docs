@@ -39,7 +39,7 @@ graph TD
 - Config lives in a **config file** (`immich-config.json` via `IMMICH_CONFIG_FILE`), not the UI — so it survives a database wipe.
 
 !!! warning "Lockout recovery"
-    Because sign-in is Google-only, if OAuth breaks: open `https://immich.ts.debdut.in/auth/login?autoLaunch=0` to reach the login page, set `passwordLogin.enabled: true` in `immich-config.json` and `make up immich`, then `docker exec -it immich_server immich-admin reset-admin-password`.
+    Because sign-in is Google-only, if OAuth breaks: open `https://immich.ts.debdut.in/auth/login?autoLaunch=0` to reach the login page, set `passwordLogin.enabled: true` in `immich-config.json` and `lab restart immich`, then `docker exec -it immich_server immich-admin reset-admin-password`.
 
 ## 🗂️ Storage
 
@@ -47,7 +47,7 @@ graph TD
 - A **per-user quota** is set (via the DB `quotaSizeInBytes`) — this also gives a meaningful "used" figure, since the raw disk-capacity widget misreads OrbStack's virtiofs mount and shows a bogus (inflated) total.
 
 !!! note "Config file locks the Settings UI"
-    Setting `IMMICH_CONFIG_FILE` makes the **entire** admin Settings UI read-only. To change a setting, edit `immich-config.json` (a partial config that merges over defaults) and `make up immich`, or temporarily comment out the env + mount.
+    Setting `IMMICH_CONFIG_FILE` makes the **entire** admin Settings UI read-only. To change a setting, edit `immich-config.json` (a partial config that merges over defaults) and `lab restart immich`, or temporarily comment out the env + mount.
 
 ## 💾 Backups
 

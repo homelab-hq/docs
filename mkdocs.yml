@@ -81,7 +81,7 @@ nav:
       - Homelab Assistant: services/sage.md
       - Automation: services/automation.md
   - Operations:
-      - Management: operations/makefile.md
+      - Management: operations/management.md
       - Updates & Scheduling: operations/updates.md
       - Backups: operations/backrest.md
       - Troubleshooting: operations/troubleshooting.md

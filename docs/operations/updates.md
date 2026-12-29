@@ -11,7 +11,7 @@ Two services keep the stack current and automate recurring maintenance: **Diun**
 - **Config**: Watch rules live in `diun.yml` (mounted read-only).
 
 !!! note "Notify, Don't Auto-Update"
-    Diun only *reports* available updates. Applying them is a deliberate step via `make update`, keeping upgrades under manual control.
+    Diun only *reports* available updates. Applying them is a deliberate step via `lab update`, keeping upgrades under manual control.
 
 ## ⏰ xyOps — Job Scheduler
 
