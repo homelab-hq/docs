@@ -62,6 +62,7 @@ nav:
   - Security Model: security.md
   - Infrastructure:
       - Overview: infrastructure/overview.md
+      - Home Network: infrastructure/network.md
       - Networking & VPN: infrastructure/tailscale.md
       - Public Ingress: infrastructure/cloudflared.md
       - Egress VPN: infrastructure/warp.md
