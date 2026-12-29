@@ -4,8 +4,9 @@
 
 ## 🎧 Role
 
-- **Audiobooks**: Serves the library from `/Volumes/homelab/streaming/media/audiobooks`.
-- **Podcasts**: Manages subscriptions and auto-downloads new episodes to `/Volumes/homelab/streaming/media/podcasts`.
+- **Audiobooks**: Serves the library from `/Volumes/streaming/media/audiobooks`.
+- **Ebooks**: Serves EPUBs from `/Volumes/streaming/media/ebooks`, readable in the web and iOS clients (AudioBooth).
+- **Podcasts**: Manages subscriptions and auto-downloads new episodes to `/Volumes/streaming/media/podcasts`.
 - **Progress Sync**: Playback position follows you across web and mobile clients.
 - **Offline**: Mobile apps download titles for listening without connectivity — well suited to a commute.
 - **Access**: [audiobookshelf.ts.debdut.in](http://audiobookshelf.ts.debdut.in)
