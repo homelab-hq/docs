@@ -1535,7 +1535,7 @@
 
 
 <h1 id="docker-socket-proxy">Docker Socket Proxy<a class="headerlink" href="#docker-socket-proxy" title="Permanent link">&para;</a></h1>
-<p>Several services need to read the Docker API — Homepage for auto-discovery, Diun for image polling, Autoheal for restarts. Exposing the raw Docker socket to any of them would be equivalent to granting <strong>host root</strong>. Instead, each consumer talks to its own hardened <a href="https://github.com/Tecnativa/docker-socket-proxy">socket proxy</a> with a minimal, per-consumer endpoint allowlist.</p>
+<p>Several services need to read the Docker API — Homepage for auto-discovery, Autoheal for restarts. Exposing the raw Docker socket to any of them would be equivalent to granting <strong>host root</strong>. Instead, each consumer talks to its own hardened <a href="https://github.com/Tecnativa/docker-socket-proxy">socket proxy</a> with a minimal, per-consumer endpoint allowlist.</p>
 <h2 id="principle">🛡️ Principle<a class="headerlink" href="#principle" title="Permanent link">&para;</a></h2>
 <blockquote>
 <p>One proxy per consumer, each with the least privilege it needs.</p>
@@ -1562,12 +1562,6 @@
 <td style="text-align: left;"><code>socket-proxy-sage</code></td>
 <td style="text-align: left;">SAGE</td>
 <td style="text-align: left;"><code>CONTAINERS</code>, <code>INFO</code>, <code>PING</code>, <code>VERSION</code></td>
-<td style="text-align: left;">❌ Read-only</td>
-</tr>
-<tr>
-<td style="text-align: left;"><code>socket-proxy-diun</code></td>
-<td style="text-align: left;">Diun</td>
-<td style="text-align: left;"><code>CONTAINERS</code>, <code>IMAGES</code>, <code>INFO</code>, <code>PING</code>, <code>VERSION</code></td>
 <td style="text-align: left;">❌ Read-only</td>
 </tr>
 <tr>

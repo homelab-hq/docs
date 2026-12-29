@@ -1214,10 +1214,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#diun-image-update-notifier" class="md-nav__link">
+  <a href="#update-check" class="md-nav__link">
     <span class="md-ellipsis">
       
-        🔔 Diun — Image Update Notifier
+        🔔 Update Check
       
     </span>
   </a>
@@ -1460,10 +1460,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#diun-image-update-notifier" class="md-nav__link">
+  <a href="#update-check" class="md-nav__link">
     <span class="md-ellipsis">
       
-        🔔 Diun — Image Update Notifier
+        🔔 Update Check
       
     </span>
   </a>
@@ -1513,17 +1513,16 @@
 
 
 <h1 id="updates-scheduling">Updates &amp; Scheduling<a class="headerlink" href="#updates-scheduling" title="Permanent link">&para;</a></h1>
-<p>Two services keep the stack current and automate recurring maintenance: <strong>Diun</strong> watches for new container images, and <strong>xyOps</strong> runs scheduled jobs against the homelab.</p>
-<h2 id="diun-image-update-notifier">🔔 Diun — Image Update Notifier<a class="headerlink" href="#diun-image-update-notifier" title="Permanent link">&para;</a></h2>
-<p><a href="https://crazymax.dev/diun/">Diun</a> polls container registries and notifies when a newer image is available for any running container.</p>
+<p><strong><code>lab</code></strong> shows which containers have newer images, and <strong>xyOps</strong> runs scheduled jobs against the homelab.</p>
+<h2 id="update-check">🔔 Update Check<a class="headerlink" href="#update-check" title="Permanent link">&para;</a></h2>
+<p>The <a href="../management/"><code>lab</code></a> interface compares running containers with their registries when it opens, every six hours after that, and when a task finishes. It downloads no images. An arrow marks each stack that has something newer:</p>
 <ul>
-<li><strong>Discovery</strong>: Reads running containers via a read-only <a href="../../infrastructure/socket-proxy/"><code>socket-proxy-diun</code></a> — no raw Docker socket access.</li>
-<li><strong>Notifications</strong>: New-image alerts are delivered through the notification pipeline to Telegram.</li>
-<li><strong>Config</strong>: Watch rules live in <code>diun.yml</code> (mounted read-only).</li>
+<li><strong>Blue</strong>: press <code>p</code> to get it.</li>
+<li><strong>Purple</strong>: the compose file asks for an older version, so change the tag first.</li>
 </ul>
 <div class="admonition note">
-<p class="admonition-title">Notify, Don't Auto-Update</p>
-<p>Diun only <em>reports</em> available updates. Applying them is a deliberate step via <code>lab update</code>, keeping upgrades under manual control.</p>
+<p class="admonition-title">Show, Don't Auto-Update</p>
+<p>The check only <em>shows</em> available updates. Applying them is a deliberate step, keeping upgrades under manual control.</p>
 </div>
 <h2 id="xyops-job-scheduler">⏰ xyOps — Job Scheduler<a class="headerlink" href="#xyops-job-scheduler" title="Permanent link">&para;</a></h2>
 <p><a href="https://github.com/pixlcore">xyOps</a> (with its <code>xysat</code> satellite agent) provides scheduled task orchestration for the homelab.</p>
