@@ -12,7 +12,7 @@
         <meta name="author" content="Debdut Goswami">
       
       
-        <link rel="canonical" href="https://homelab.debdut.in/operations/makefile/">
+        <link rel="canonical" href="https://homelab.debdut.in/operations/management/">
       
       
         <link rel="prev" href="../../services/automation/">
@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -33,10 +33,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -55,7 +55,7 @@
       
     
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -80,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#infrastructure-management-cli-api" class="md-skip">
+        <a href="#infrastructure-management" class="md-skip">
           Skip to content
         </a>
       
@@ -507,6 +507,34 @@
     
   
     Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../infrastructure/network/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home Network
   
 
     
@@ -1158,6 +1186,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#interface" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🖥️ Interface
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#key-commands" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1177,52 +1216,13 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="🛠️ Usage Examples">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#start-all-services" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Start All Services
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#restart-a-specific-service" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Restart a Specific Service
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#follow-logs-for-all-monitoring-components" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Follow Logs for All Monitoring Components
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
 </li>
       
         <li class="md-nav__item">
-  <a href="#advanced-features" class="md-nav__link">
+  <a href="#how-it-works" class="md-nav__link">
     <span class="md-ellipsis">
       
-        ⚙️ Advanced Features
+        ⚙️ How It Works
       
     </span>
   </a>
@@ -1471,6 +1471,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#interface" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🖥️ Interface
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#key-commands" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1490,52 +1501,13 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="🛠️ Usage Examples">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#start-all-services" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Start All Services
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#restart-a-specific-service" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Restart a Specific Service
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#follow-logs-for-all-monitoring-components" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Follow Logs for All Monitoring Components
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
 </li>
       
         <li class="md-nav__item">
-  <a href="#advanced-features" class="md-nav__link">
+  <a href="#how-it-works" class="md-nav__link">
     <span class="md-ellipsis">
       
-        ⚙️ Advanced Features
+        ⚙️ How It Works
       
     </span>
   </a>
@@ -1562,8 +1534,10 @@
   
 
 
-<h1 id="infrastructure-management-cli-api">Infrastructure Management (CLI API)<a class="headerlink" href="#infrastructure-management-cli-api" title="Permanent link">&para;</a></h1>
-<p>The infrastructure is managed through a unified CLI, providing an industry-standard interface for all lifecycle operations.</p>
+<h1 id="infrastructure-management">Infrastructure Management<a class="headerlink" href="#infrastructure-management" title="Permanent link">&para;</a></h1>
+<p>Every stack is managed with <code>lab</code>, a Python CLI with a full-screen terminal interface. It finds stacks automatically: any folder with a <code>compose.yaml</code>.</p>
+<h2 id="interface">🖥️ Interface<a class="headerlink" href="#interface" title="Permanent link">&para;</a></h2>
+<p>Run <code>lab</code> on its own. A tree on the left lists the stacks with their containers and health. The tabs on the right show an overview, live logs, details and the progress of running tasks. Press <code>?</code> for the keys.</p>
 <h2 id="key-commands">🚀 Key Commands<a class="headerlink" href="#key-commands" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -1575,52 +1549,53 @@
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><strong>make up</strong></td>
+<td style="text-align: left;"><strong>lab up</strong></td>
 <td style="text-align: left;">Start</td>
-<td style="text-align: left;">Initiates the infrastructure in dependency order.</td>
+<td style="text-align: left;">Starts everything in dependency order.</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>make down</strong></td>
+<td style="text-align: left;"><strong>lab down</strong></td>
 <td style="text-align: left;">Stop</td>
-<td style="text-align: left;">Gracefully stops all services and infrastructure.</td>
+<td style="text-align: left;">Stops all services, infrastructure last.</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>make restart</strong></td>
+<td style="text-align: left;"><strong>lab restart</strong></td>
 <td style="text-align: left;">Reset</td>
-<td style="text-align: left;">Performs a full cycle: down followed by up.</td>
+<td style="text-align: left;">Replaces the containers.</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>make status</strong></td>
+<td style="text-align: left;"><strong>lab status</strong></td>
 <td style="text-align: left;">Health</td>
-<td style="text-align: left;">Shows combined health telemetry of all containers.</td>
+<td style="text-align: left;">Shows the health and address of each container.</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>make update</strong></td>
-<td style="text-align: left;">Full Update</td>
-<td style="text-align: left;">Pulls latest images and performs a rolling restart.</td>
+<td style="text-align: left;"><strong>lab update</strong></td>
+<td style="text-align: left;">Update</td>
+<td style="text-align: left;">Gets new images, then replaces only the containers that changed.</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>make logs</strong></td>
+<td style="text-align: left;"><strong>lab logs</strong></td>
 <td style="text-align: left;">Observability</td>
-<td style="text-align: left;">Aggregates logs from across all service layers.</td>
+<td style="text-align: left;">Follows logs from one or all stacks.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>lab check</strong></td>
+<td style="text-align: left;">Validation</td>
+<td style="text-align: left;">Checks every compose file.</td>
 </tr>
 </tbody>
 </table>
 <h2 id="usage-examples">🛠️ Usage Examples<a class="headerlink" href="#usage-examples" title="Permanent link">&para;</a></h2>
-<h3 id="start-all-services"><strong>Start All Services</strong><a class="headerlink" href="#start-all-services" title="Permanent link">&para;</a></h3>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>make<span class="w"> </span>up
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>lab<span class="w"> </span>up<span class="w">                </span><span class="c1"># everything</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>lab<span class="w"> </span>restart<span class="w"> </span>servarr<span class="w">   </span><span class="c1"># one stack</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>lab<span class="w"> </span>logs<span class="w"> </span>sonarr<span class="w">       </span><span class="c1"># one container</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>lab<span class="w"> </span>update<span class="w"> </span>--dry-run<span class="w">  </span><span class="c1"># show the steps without running them</span>
 </code></pre></div>
-<h3 id="restart-a-specific-service"><strong>Restart a Specific Service</strong><a class="headerlink" href="#restart-a-specific-service" title="Permanent link">&para;</a></h3>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>make<span class="w"> </span>restart<span class="w"> </span>&lt;service_name&gt;
-</code></pre></div>
-<h3 id="follow-logs-for-all-monitoring-components"><strong>Follow Logs for All Monitoring Components</strong><a class="headerlink" href="#follow-logs-for-all-monitoring-components" title="Permanent link">&para;</a></h3>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>make<span class="w"> </span>logs<span class="w"> </span>monitoring
-</code></pre></div>
-<h2 id="advanced-features">⚙️ Advanced Features<a class="headerlink" href="#advanced-features" title="Permanent link">&para;</a></h2>
+<h2 id="how-it-works">⚙️ How It Works<a class="headerlink" href="#how-it-works" title="Permanent link">&para;</a></h2>
 <ul>
-<li><strong>Dependency Order</strong>: Critical infrastructure (Tailscale, Nginx Proxy Manager) is prioritized before application layers.</li>
-<li><strong>Service-Specific Control</strong>: Most commands support an optional service argument for surgical operations.</li>
-<li><strong>Visual Feedback</strong>: Provides color-coded, real-time output for all management steps.</li>
+<li><strong>Dependency order</strong>: The firewall, Tailscale and Nginx Proxy Manager start before the applications, which wait until Tailscale is healthy.</li>
+<li><strong>Shared networks</strong>: Containers that use another container's network are recreated when that container is replaced.</li>
+<li><strong>Parallel downloads</strong>: Images for several stacks are pulled at once. Builds and starts run one at a time.</li>
 </ul>
 
 
@@ -1677,10 +1652,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "search.suggest", "search.highlight", "content.code.copy", "content.code.annotate"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "search.suggest", "search.highlight", "content.code.copy", "content.code.annotate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
       
