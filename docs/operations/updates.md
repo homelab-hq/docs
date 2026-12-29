@@ -1,17 +1,16 @@
 # Updates & Scheduling
 
-Two services keep the stack current and automate recurring maintenance: **Diun** watches for new container images, and **xyOps** runs scheduled jobs against the homelab.
+**`lab`** shows which containers have newer images, and **xyOps** runs scheduled jobs against the homelab.
 
-## 🔔 Diun — Image Update Notifier
+## 🔔 Update Check
 
-[Diun](https://crazymax.dev/diun/) polls container registries and notifies when a newer image is available for any running container.
+The [`lab`](management.md) interface compares running containers with their registries when it opens, every six hours after that, and when a task finishes. It downloads no images. An arrow marks each stack that has something newer:
 
-- **Discovery**: Reads running containers via a read-only [`socket-proxy-diun`](../infrastructure/socket-proxy.md) — no raw Docker socket access.
-- **Notifications**: New-image alerts are delivered through the notification pipeline to Telegram.
-- **Config**: Watch rules live in `diun.yml` (mounted read-only).
+- **Blue**: press `p` to get it.
+- **Purple**: the compose file asks for an older version, so change the tag first.
 
-!!! note "Notify, Don't Auto-Update"
-    Diun only *reports* available updates. Applying them is a deliberate step via `lab update`, keeping upgrades under manual control.
+!!! note "Show, Don't Auto-Update"
+    The check only *shows* available updates. Applying them is a deliberate step, keeping upgrades under manual control.
 
 ## ⏰ xyOps — Job Scheduler
 

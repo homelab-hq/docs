@@ -1,6 +1,6 @@
 # Docker Socket Proxy
 
-Several services need to read the Docker API — Homepage for auto-discovery, Diun for image polling, Autoheal for restarts. Exposing the raw Docker socket to any of them would be equivalent to granting **host root**. Instead, each consumer talks to its own hardened [socket proxy](https://github.com/Tecnativa/docker-socket-proxy) with a minimal, per-consumer endpoint allowlist.
+Several services need to read the Docker API — Homepage for auto-discovery, Autoheal for restarts. Exposing the raw Docker socket to any of them would be equivalent to granting **host root**. Instead, each consumer talks to its own hardened [socket proxy](https://github.com/Tecnativa/docker-socket-proxy) with a minimal, per-consumer endpoint allowlist.
 
 ## 🛡️ Principle
 
@@ -14,7 +14,6 @@ If any single container is compromised, the blast radius is limited to that prox
 | :--- | :--- | :--- | :--- |
 | `socket-proxy-homepage` | Homepage | `CONTAINERS`, `INFO`, `PING`, `VERSION` | ❌ Read-only |
 | `socket-proxy-sage` | SAGE | `CONTAINERS`, `INFO`, `PING`, `VERSION` | ❌ Read-only |
-| `socket-proxy-diun` | Diun | `CONTAINERS`, `IMAGES`, `INFO`, `PING`, `VERSION` | ❌ Read-only |
 | `socket-proxy-xyops` | xyOps | `CONTAINERS`, `EXEC`, `IMAGES` | ⚠️ `POST` (exec) |
 | `socket-proxy-autoheal` | Autoheal | `CONTAINERS`, `ALLOW_RESTARTS` | ⚠️ `POST` (restart) |
 
